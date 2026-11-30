@@ -9,7 +9,7 @@ services:
     - .env
     environment:
       TZ: Europe/Rome
-    image: leolitaly/mdc-ngi:26.11.29
+    image: leolitaly/mdc-ngi:26.11.30
     labels:
       createdBy: Apps
     networks:
